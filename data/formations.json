@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "slug": "integrateur-web",
+    "title": "Intégrateur Web",
+    "shortDescription": "Formation en Intégration Web",
+    "longDescription": "Apprentissage approfondi de l'intégration de maquettes graphiques en utilisant HTML5, CSS3, JavaScript et les frameworks modernes. Focus sur le responsive design et l'accessibilité web.",
+    "tags": ["Bac +2", "9 mois"],
+    "image": "/images/formations/integrateur.png"
+  },
+  {
+    "id": 2,
+    "slug": "testeur-logiciel",
+    "title": "Testeur Logiciel",
+    "shortDescription": "Formation en Test Logiciel",
+    "longDescription": "Spécialisation dans l'assurance qualité (QA), incluant la conception de plans de tests, l'automatisation des tests, et l'utilisation d'outils de suivi d'anomalies.",
+    "tags": ["Bac +2", "9 mois"],
+    "image": "/images/formations/taskflow.png"
+  },
+  {
+    "id": 3,
+    "slug": "developpeur-low-code",
+    "title": "Développeur Low-Code",
+    "shortDescription": "Formation en Développement Low-Code",
+    "longDescription": "Maîtrise des outils de développement rapide pour créer des applications métiers complexes avec un minimum de code manuel, tout en conservant une logique algorithmique forte.",
+    "tags": ["Bac +2", "6 mois"],
+    "image": "https://oc-static.imgix.net/prod/images/paths/illustrations/977/17461913883709_path_977%20copie%201-min.png?auto=compress,format&q=60&w=300&dpr=2"
+  }
+]
