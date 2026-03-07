@@ -13,8 +13,8 @@ export const metadata = {
 export default function Projects() {
   return (
     <div className= {styles.container}>
-      <h1 className="title">Mes Projets</h1>
-      <p className="description">
+      <h1 className={styles.title}>Mes Projets</h1>
+      <p className={styles.description}>
         Découvrez les projets sur lesquels j&apos;ai travaillé
       </p>
 

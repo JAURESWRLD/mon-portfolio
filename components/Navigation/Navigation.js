@@ -18,7 +18,7 @@ export default function Navigation() {
 
  return (
    <nav className={styles.nav}>
-     <div className="container">
+     <div className={styles.container}>
        <Link href="/" className={styles.logo}>
          Mon Portfolio
        </Link>

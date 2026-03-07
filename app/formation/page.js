@@ -50,4 +50,10 @@ export default function Formations() {
   );
 }
 
+export function generateStaticParams() {
+   return formationData.map((formation) => ({
+       slug: formation.slug,
+   }))
+}
+
 

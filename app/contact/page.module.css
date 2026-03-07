@@ -1,7 +1,20 @@
-.container{
-    max-width: 80%;
+.container {
+    max-width: 1200px;
     margin: 0 auto;
     padding: 4rem 2rem;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.description {
+    font-size: 1.25rem;
+    color: #666;
+    margin-bottom: 3rem;
 }
 .contactWrapper {
   display: grid;
@@ -93,9 +106,47 @@
   transform: translateY(-2px);
 }
 
+.title {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.description {
+    color: #666;
+    margin-bottom: 3rem;
+    font-size: 1.25rem;
+}
+
 @media (max-width: 768px) {
+  .container {
+    width: 100%;
+  }
+
   .contactWrapper {
     grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .contactInfo {
+    padding: 1.5rem;
+    height: auto;
+  }
+
+  .contactInfo h2 {
+    font-size: 1.25rem;
+  }
+
+  .form {
+    padding: 1.5rem;
+  }
+
+  .formGroup input,
+  .formGroup textarea {
+    padding: 0.625rem;
+    font-size: 16px;
   }
 }
+
 

@@ -4,13 +4,66 @@
   box-sizing: border-box;
 }
 
+/* prevent horizontal scrolling caused by occasional overflow */
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* ensure media inside containers never push outside viewport */
+img,
+video,
+iframe,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* make images and media shrink to viewport to avoid overflow */
+img,
+video,
+iframe,
+picture {
+  max-width: 100%;
+}
+
 body {
   font-family: system-ui, -apple-system, sans-serif;
-  line-height: 1.6;
+  font-size: 16px;
+  line-height: 1.5;
   color: #333;
   background-color: #fafafa;
 }
 
 main {
   min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-poppins), sans-serif;
+    font-weight: 700;
+}
+
+.title {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.description {
+    color: #666;
+    margin-bottom: 3rem;
+    font-size: 1rem;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 3rem;
+  }
+  
+  .description {
+    font-size: 1.25rem;
+    margin-bottom: 3rem;
+  }
 }

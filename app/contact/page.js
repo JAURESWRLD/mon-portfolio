@@ -4,8 +4,8 @@ import styles from './page.module.css'
 export default function Contact() {
   return (
     <div className={styles.container}>
-      <h1 className="title">Me Contacter</h1>
-      <p className="description">
+      <h1 className={styles.title}>Me Contacter</h1>
+      <p className={styles.description}>
         Une question ? Un projet ? N&apos;hésitez pas à me contacter !
       </p>
 

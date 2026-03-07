@@ -1,12 +1,25 @@
-.container{
-  width: 80%;
-  margin: 0 auto;
-  padding: 1rem 2rem;
+.container {
+  max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.description {
+    font-size: 1.25rem;
+    color: #666;
+    margin-bottom: 3rem;
 }
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 2rem;
+    display: grid
 }
 
 .card {
@@ -18,6 +31,8 @@
   text-decoration: none;
   color: inherit;
   cursor: pointer;
+  display: block;
+  width: 100%;
 }
 
 .card:hover {
@@ -66,3 +81,37 @@
   margin-bottom: 1rem;
   display: block;
 }
+
+/* mobile adjustments */
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+
+  .card h2 {
+    font-size: 1.25rem;
+  }
+
+  .card p {
+    font-size: 0.95rem;
+  }
+
+  .image {
+    height: 150px;
+  }
+
+  .tags span {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+  }
+}
+

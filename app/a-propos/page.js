@@ -3,7 +3,7 @@ import styles from './page.module.css'
 export default function About() {
   return (
     <div className={styles.container}>
-      <h1 className="title">À propos de moi</h1>
+      <h1 className={styles.title}>À propos de moi</h1>
       
       <div className={styles.content}>
         <div className={styles.bio}>
